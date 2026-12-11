@@ -13,7 +13,7 @@
   <a href="mailto:helloankitgaur@gmail.com"><img src="https://img.shields.io/badge/Email-helloankitgaur%40gmail.com-17160f?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="tel:+918700233007"><img src="https://img.shields.io/badge/Phone-%2B91%2087002%2033007-17160f?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" /></a>
   <a href="https://www.linkedin.com/in/helloankitgaur/"><img src="https://img.shields.io/badge/LinkedIn-helloankitgaur-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/printAnkit/ankit-portfolio"><img src="https://img.shields.io/badge/Portfolio-ankit--portfolio-1f4d36?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ankitgaur.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ankitgaur.vercel.app-1f4d36?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
