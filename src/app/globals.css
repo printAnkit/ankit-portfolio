@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Classic: ink on warm paper, one deep green, serif headings. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: #f5f2ea;
+  --color-paper-deep: #ece7db;
+  --color-ink: #17160f;
+  --color-ink-soft: #3b3a33;
+  --color-muted: #6b675c;
+  --color-line: #d9d2c2;
+  --color-green: #1f4d36;
+  --color-green-soft: #e3ebe2;
+  --font-serif: var(--font-serif-src);
+  --font-sans: var(--font-sans-src);
+  --font-mono: var(--font-mono-src);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: #f5f2ea;
+}
+
+::selection {
+  background: #1f4d36;
+  color: #f5f2ea;
+}
+
+/* Hero enters once on load */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
   }
 }
+.rise {
+  animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--d, 0ms);
+}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Underline that draws on hover */
+.link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.35s ease;
+}
+.link-draw:hover {
+  background-size: 100% 1px;
+}
+
+/* The one scroll moment: the Predict figures rule draws in when reached */
+.reveal-line {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.is-in .reveal-line {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rise {
+    animation: none;
+  }
+  .reveal-line {
+    transform: none;
+    transition: none;
+  }
 }
